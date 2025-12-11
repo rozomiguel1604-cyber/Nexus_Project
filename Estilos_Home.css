@@ -1,0 +1,95 @@
+/* ================= TIPOGRAFÍA ================= */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap');
+
+body {
+  font-family: 'Oswald', sans-serif;
+  color: #0f4c6b;
+}
+
+/* ================= JERARQUÍA ================= */
+h1 { font-size: 64px; font-weight: 700; }
+h2 { font-size: 32px; font-weight: 700; }
+h3 { font-size: 20px; }
+h4 { font-size: 16px; }
+
+/* ================= VARIABLES ================= */
+:root {
+  --chathams-blue: #0f4c6b;
+  --smalt-blue: #4b7b91;
+  --bali-hai: #87a6b5;
+  --jungle-mist: #c3d3da;
+  --nexus-red: #e60004;
+}
+
+/* ================= UTILIDADES ================= */
+.bg-nexus-red { background-color: var(--nexus-red); }
+.text-nexus-red { color: var(--nexus-red); }
+.hidden { display: none; }
+
+/* ================= BOTONES ================= */
+.button-red {
+  background-color: var(--nexus-red);
+  color: white;
+  padding: 0.5rem 1.25rem;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+/* ================= IMÁGENES ================= */
+img {
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+/* ================= NEXUS – BLOQUE RESPONSIVO MAESTRO ================= */
+
+.nexus-session {
+  width: 100%;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.nexus-block {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 3rem);
+  box-sizing: border-box;
+}
+.full-width {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+}
+
+/* ================= BREAKPOINTS ================= */
+
+/* Móviles pequeños */
+@media (max-width: 360px) {
+  .nexus-block {
+    padding-inline: 1rem;
+  }
+}
+
+/* Móviles estándar */
+@media (max-width: 600px) {
+  .nexus-block {
+    padding-inline: 1.25rem;
+  }
+}
+
+/* Tablets */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .nexus-block {
+    max-width: 960px;
+  }
+}
+
+/* Plegables */
+@media (min-width: 1025px) and (max-width: 1280px) {
+  .nexus-block {
+    max-width: 1100px;
+  }
+}

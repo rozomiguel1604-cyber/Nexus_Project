@@ -1,0 +1,192 @@
+/* Tipografía */
+    body {
+    font-family: 'Oswald', sans-serif;
+    color: #0f4c6b; /* Chathams Blue (principal) */
+
+}
+
+    /* Jerarquía de textos */
+    h1 { font-size: 64px; font-weight: 700; }
+    h2 { font-size: 32px; font-weight: 700; }
+    h3, .text-v1 { font-size: 20px; font-weight: 400; }
+    h4, .text-v2 { font-size: 16px; font-weight: 400; }
+
+    /* Colores principales */
+    :root {
+    --chathams-blue: #0f4c6b;
+    --smalt-blue: #4b7b91;
+    --bali-hai: #87a6b5;
+    --jungle-mist: #c3d3da;
+    --nexus-red: #e60004;
+        
+}
+
+    /* Utilidades de color */
+    .bg-chathams-blue { background-color: var(--chathams-blue); }
+    .bg-smalt-blue { background-color: var(--smalt-blue); }
+    .bg-bali-hai { background-color: var(--bali-hai); }
+    .bg-jungle-mist { background-color: var(--jungle-mist); }
+    .bg-nexus-red { background-color: var(--nexus-red); }
+
+    .text-chathams-blue { color: var(--chathams-blue); }
+    .text-smalt-blue { color: var(--smalt-blue); }
+    .text-bali-hai { color: var(--bali-hai); }
+    .text-jungle-mist { color: var(--jungle-mist); }
+    .text-nexus-red { color: var(--nexus-red); }
+
+    /* Botones */
+    .button-red {
+    background-color: var(--nexus-red);
+    color: white;
+    padding: 0.5rem 1.25rem;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    border-radius: 4px;
+        
+}
+    .button-red:hover {
+    background-color: #b50003;
+}
+
+    /* Imágenes e iconografía */
+    img, .icon {
+    border-radius: 4px;
+    object-fit: cover;
+    font-family: 'Rounded Regular', sans-serif;
+}
+    .vector,
+    .vector * {
+    box-sizing: border-box;
+}
+
+    .vector {
+    width: 32px;
+    height: 32px;
+    position: relative;
+    overflow: visible;
+}
+    .footer-icons img {
+    width: 24px;
+    height: 24px;
+}
+    .hidden {
+    display: none;
+}
+    #panelNotificaciones {
+    border: none;
+    border-radius: 12px;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+    /* Sección Programas */
+    .programas {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+    .programas h2 {
+    background-color: var(--chathams-blue);
+    color: white;
+    display: inline-block;
+    padding: 10px 30px;
+    margin-bottom: 40px;
+
+}
+
+    .grid-programas {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 5 columnas iguales */
+    gap: 30px;
+
+}
+
+    .card-programa {
+    background-color: white;
+    border: 1px solid var(--bali-hai);
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid var(--bali-hai);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+    .card-programa:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+    .card-programa img {
+    width: 100%;
+    height: 150px;
+}
+
+    .card-programa h3 {
+    margin-top: 15px;
+    font-size: 30px; 
+    font-weight: 400;
+    color: var(--chathams-blue);
+
+}
+
+    .card-programa p {
+    color: var(--smalt-blue);
+
+}
+
+/* ---------------- Sección Opciones Académicas ---------------- */
+.opciones-academicas {
+  padding: 2rem;
+  background-color: #f9f9f9;
+}
+
+.titulo-opciones-academicas {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--chathams-blue);
+}
+
+/* Grid de tarjetas */
+.opciones-academicas-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 1.5rem;
+}
+
+/* Tarjeta individual */
+.opciones-academicas-card {
+  background: white;
+  border: 1px solid var(--jungle-mist);
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.opciones-academicas-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 12px rgba(0,0,0,0.15);
+}
+.opciones-academicas-titulo {
+  font-size: 20px;
+  font-weight: 400;
+  margin-bottom: 0.5rem;
+  color: var(--nexus-red);
+}
+
+.opciones-academicas-desc {
+  font-size: 14px;
+  color: var(--bali-hai);
+  margin-bottom: 1rem;
+}
+
+/* Adaptación para pantallas pequeñas */
+@media (max-width: 768px) {
+    .contenedor-tarjetas {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}

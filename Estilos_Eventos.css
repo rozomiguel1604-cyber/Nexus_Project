@@ -1,0 +1,153 @@
+/* Tipografía */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap');
+
+body {
+  font-family: 'Oswald', sans-serif;
+  color: #0f4c6b; /* Chathams Blue (principal) */
+}
+
+/* Jerarquía de textos */
+h1 {
+  font-size: 64px;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+h3, .text-v1 {
+  font-size: 20px;
+  font-weight: 400;
+}
+
+h4, .text-v2 {
+  font-size: 16px;
+  font-weight: 400;
+}
+
+/* Colores principales */
+:root {
+  --chathams-blue: #0f4c6b;
+  --smalt-blue: #4b7b91;
+  --bali-hai: #87a6b5;
+  --jungle-mist: #c3d3da;
+  --nexus-red: #e60004;
+}
+
+/* Utilidades de color */
+.bg-chathams-blue { background-color: var(--chathams-blue); }
+.bg-smalt-blue { background-color: var(--smalt-blue); }
+.bg-bali-hai { background-color: var(--bali-hai); }
+.bg-jungle-mist { background-color: var(--jungle-mist); }
+.bg-nexus-red { background-color: var(--nexus-red); }
+
+.text-chathams-blue { color: var(--chathams-blue); }
+.text-smalt-blue { color: var(--smalt-blue); }
+.text-bali-hai { color: var(--bali-hai); }
+.text-jungle-mist { color: var(--jungle-mist); }
+.text-nexus-red { color: var(--nexus-red); }
+
+/* Botones */
+.button-red {
+  background-color: var(--nexus-red);
+  color: white;
+  padding: 0.5rem 1.25rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition : background-color 0.3s;
+}
+
+    /* Imágenes e iconografía */
+    img, .icon {
+    border-radius: 4px;
+    object-fit: cover;
+    font-family: 'Rounded Regular', sans-serif;
+}
+    .vector,
+    .vector * {
+    box-sizing: border-box;
+}
+
+    .vector {
+    width: 32px;
+    height: 32px;
+    position: relative;
+    overflow: visible;
+}
+    .footer-icons img {
+    width: 24px;
+    height: 24px;
+}
+    .hidden {
+    display: none;
+}
+    #panelNotificaciones {
+    border: none;
+    border-radius: 12px;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+/* Sección eventos */
+.eventos {
+  padding: 2rem;
+  background-color: #f9f9f9;
+}
+
+.titulo-eventos {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--chathams-blue);
+}
+
+/* Grid de tarjetas */
+.eventos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Tarjeta individual */
+.evento-card {
+  background: white;
+  border: 1px solid var(--jungle-mist);
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.evento-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 12px rgba(0,0,0,0.15);
+}
+
+.evento-fecha {
+  font-size: 14px;
+  color: var(--smalt-blue);
+  margin-bottom: 0.5rem;
+}
+
+.evento-titulo {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: var(--chathams-blue);
+}
+
+.evento-desc {
+  font-size: 14px;
+  color: var(--bali-hai);
+  margin-bottom: 1rem;
+}
+
+/* Botón ya definido globalmente, pero le damos un pequeño ajuste */
+.evento-card .button-red {
+  width: 100%;
+  border-radius: 4px;
+}

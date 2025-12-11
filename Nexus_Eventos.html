@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXUS - Plataforma de Aprendizaje</title>
+  <link rel="stylesheet" href="Estilos_Eventos.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans text-[#002f4b]">
+
+<!-- Header -->
+ 
+<header class="border-b p-4 flex justify-between items-center">
+  <!-- Logo y subtítulo -->
+  <div class="text-sm font-bold">
+    NEXUS<br>
+    <span class="font-normal text-xs">Plataforma de Aprendizaje Personalizado</span>
+  </div>
+
+  <!-- Iconos + Menú + Lupa -->
+  <div class="flex items-center space-x-4">
+
+    <!-- Notificaciones -->
+    <button aria-label="Notificaciones" class="text-[#0F4D6B] h-10 flex items-center justify-center -mr-2">
+      <img src="C:\Users\User\Desktop\Nexxus\IMAGENES PROYECTO\Notifications Button.png" alt="Notificaciones" class="w-5 h-5 object-contain" />
+    </button>
+
+    <!-- Usuario -->
+    <button aria-label="Perfil" class="text-[#0F4D6B] h-10 flex items-center justify-center">
+      <img src="IMAGENES_PROYECTO/User.png" alt="Usuario" class="w-5 h-5 object-contain" />
+    </button>
+
+    <!-- Navegación -->
+    <nav class="text-xs space-x-1 text-[#0F4D6B] hidden md:block">
+      <a href="index.php">Inicio Rápido</a> |
+      <a href="Nexus_Programas.php">Estudios</a> |
+      <a href="Nexus_Matriculate.php">Matricúlate</a> |
+      <a href="Nexus_Equipo.php">Plantilla y Equipo</a> |
+      <a href="Nexus_Eventos.php">Eventos</a> |
+      <a href="#">La plataforma</a> |
+      <a href="#">Más</a> 
+    </nav>
+
+    <!-- Lupa -->
+    <button aria-label="Buscar" class="text-[#E60004] h-10 flex items-center justify-center">
+      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M21 21L15.65 15.65M18 10.5C18 14.0899 15.0899 17 11.5 17C7.91015 17 5 14.0899 5 10.5C5 6.91015 7.91015 4 11.5 4C15.0899 4 18 6.91015 18 10.5Z"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+
+<!-- Hero -->
+<section class="relative h-[400px] bg-cover bg-center" style="background-image: url('https://i.bolder.run/r/czo0MTEzLGc6eDYwMA/23a560c3/955014-harvard.jpg');">
+  <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col justify-center items-center text-white text-center px-4">
+    <h1 class="bg-[#0F4D6B] text-4xl font-bold mb-4 px-6 py-3 text-center" >Solicitudes abiertas para primavera 2025</h1>
+    <a href="Nexus_Matriculate.php" class="bg-red-600 px-6 py-2 font-semibold">APLICA AQUÍ</a>
+  </div>
+</section>
+
+<section class="eventos">
+  <h2 class="titulo-eventos">Próximos Eventos</h2>
+  
+  <div class="eventos-grid">
+    <!-- Tarjeta 1 -->
+    <div class="evento-card">
+      <h4 class="evento-fecha">Mie, 16 de abril</h4>
+      <h3 class="evento-titulo">Encuentro profesional</h3>
+      <p class="evento-desc">Vista desde la montaña con networking y charlas inspiradoras.</p>
+      <button class="button-red">REGÍSTRATE</button>
+    </div>
+
+    <!-- Tarjeta 2 -->
+    <div class="evento-card">
+      <h4 class="evento-fecha">Jue, 25 de abril</h4>
+      <h3 class="evento-titulo">Conferencia de innovación</h3>
+      <p class="evento-desc">Expertos en tecnología comparten experiencias y tendencias.</p>
+      <button class="button-red">REGÍSTRATE</button>
+    </div>
+
+    <!-- Tarjeta 3 -->
+    <div class="evento-card">
+      <h4 class="evento-fecha">Vie, 10 de mayo</h4>
+      <h3 class="evento-titulo">Taller creativo</h3>
+      <p class="evento-desc">Sesiones prácticas para desarrollar nuevas habilidades.</p>
+      <button class="button-red">REGÍSTRATE</button>
+    </div>
+
+    <!-- Tarjeta 4 -->
+    <div class="evento-card">
+      <h4 class="evento-fecha">Sab, 25 de mayo</h4>
+      <h3 class="evento-titulo">Encuentro de comunidad</h3>
+      <p class="evento-desc">Espacio para compartir experiencias y proyectos entre estudiantes.</p>
+      <button class="button-red">REGÍSTRATE</button>
+    </div>
+  </div>
+</section>
+
+
+<!-- Contacto -->
+<section class="flex flex-col md:flex-row">
+  <!-- Columna izquierda -->
+  <div class="w-full md:w-1/2 bg-white flex justify-center items-start p-8">
+    <div class="max-w-md text-left mt-10">
+      <div class="flex items-center mb-4">
+        <img src="img/logo.svg" alt="Nexus" class="w-12 h-12 mr-3">
+        <div>
+          <h3 class="text-[24px] font-bold">NEXUS</h3>
+          <p class="text-[13px]">Plataforma de Aprendizaje Personalizado</p>
+        </div>
+      </div>
+      <p class="text-[16px]">
+        Párrafo. Haz clic aquí para agregar tu propio texto y editar.
+        Aquí puedes contar tu historia y permitir que tus usuarios sepan más sobre ti.
+      </p>
+    </div>
+  </div>
+
+
+
+
+<!-- Columna derecha -->
+<div class="w-full md:w-1/2 bg-[#CAE6F5] flex justify-center items-center p-8">
+  <form action="insert_user.php" method="POST" class="max-w-md bg-white p-6 rounded-lg shadow-md w-full">
+    <h3 class="text-[24px] font-bold mb-6">Contáctanos</h3>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <!-- Nombre -->
+      <div>
+        <label class="text-sm font-semibold block mb-1">Nombre *</label>
+        <input type="text" name="name" required 
+               class="w-full border rounded p-2 focus:outline-none focus:ring-2 focus:ring-[#0F4D6B]" />
+      </div>
+
+      <!-- Apellido -->
+      <div>
+        <label class="text-sm font-semibold block mb-1">Apellido *</label>
+        <input type="text" name="lastname" required 
+               class="w-full border rounded p-2 focus:outline-none focus:ring-2 focus:ring-[#0F4D6B]" />
+      </div>
+    </div>
+
+
+    <!-- Username -->
+    <div class="mt-4">
+      <label class="text-sm font-semibold block mb-1">Username *</label>
+      <input type="tel" name="username" required 
+             class="w-full border rounded p-2 focus:outline-none focus:ring-2 focus:ring-[#0F4D6B]" />
+    </div>
+
+    <!-- Contraseña -->
+    <div class="mt-4">
+      <label class="text-sm font-semibold block mb-1">Contraseña *</label>
+      <input type="tel" name="password" required 
+             class="w-full border rounded p-2 focus:outline-none focus:ring-2 focus:ring-[#0F4D6B]" />
+    </div>
+
+    <!-- Email -->
+    <div class="mt-4">
+      <label class="text-sm font-semibold block mb-1">Email *</label>
+      <input type="email" name="email" required 
+             class="w-full border rounded p-2 focus:outline-none focus:ring-2 focus:ring-[#0F4D6B]" />
+    </div>
+
+    <!-- Botón -->
+    <button type="submit" value="Agregar"
+            class="bg-nexus-red text-white text-sm font-semibold mt-6 px-6 py-2 rounded hover:bg-red-700 transition">
+      ENVIAR
+    </button>
+  </form>
+</div>
+
+</section>
+   
+<!-- Footer -->
+<footer class="bg-[#002f4b] text-white text-sm p-10 grid grid-cols-1 md:grid-cols-4 gap-6">
+  <div>
+    <h4 class="font-bold mb-2">Enlaces Directos</h4>
+    <ul class="space-y-1">
+      <li><a href="#">Sobre Nosotros</a></li>
+      <li><a href="#">Ayudantes</a></li>
+      <li><a href="#">Estudios</a></li>
+      <li><a href="#">Eventos</a></li>
+      <li><a href="#">Soporte financiero</a></li>
+    </ul>
+  </div>
+  <div>
+    <h4 class="font-bold mb-2">Contacto</h4>
+    <p>Oficina de registro<br>
+    Tel: +52-1-33-1250-9548<br>
+    atención@nexusmail.com</p>
+  </div>
+  <div>
+    <h4 class="font-bold mb-2">Protección de Datos</h4>
+    <ul class="space-y-1">
+      <li><a href="#">Política de tratamiento de datos personales</a></li>
+      <li><a href="#">Política de Privacidad</a></li>
+      <li><a href="#">Términos y condiciones</a></li>
+    </ul>
+  </div>
+  <div>
+    <h4 class="font-bold mb-2">Redes Sociales</h4>
+    <div class="flex space-x-3">
+      <a href="#"><img src="C:\Users\User\Desktop\Nexxus\IMAGENES PROYECTO\facebook 1.png" alt="FB" class="w-6 h-6" /></a>
+      <a href="#"><img src="C:\Users\User\Desktop\Nexxus\IMAGENES PROYECTO\instagram (1) 1.png" alt="IG" class="w-6 h-6"  /></a>
+      <a href="#"><img src="C:\Users\User\Desktop\Nexxus\IMAGENES PROYECTO\youtube 1.png" alt="YouTube" class="w-6 h-6" /></a>
+      <a href="#"><img src="C:\Users\User\Desktop\Nexxus\IMAGENES PROYECTO\linkedin (1) 1.png" alt="Linkdin" class="w-6 h-6"  /></a>
+      <a href="#"><img src="C:\Users\User\Desktop\Nexxus\IMAGENES PROYECTO\twitter-alt 1.png" alt="X" class="w-6 h-6"  /></a>
+      <a href="#"><img src="C:\Users\User\Desktop\Nexxus\IMAGENES PROYECTO\tik-tok 1.png" alt="TikTok" class="w-6 h-6" /></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
